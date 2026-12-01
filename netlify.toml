@@ -20,6 +20,21 @@
   status = 200
 
 [[redirects]]
-  from = "/(quiz|parabens|loja|checkout)"
+  from = "/quiz"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/parabens"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/loja"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/checkout"
   to = "/index.html"
   status = 200
